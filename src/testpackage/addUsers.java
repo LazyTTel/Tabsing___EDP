@@ -238,7 +238,7 @@ public class addUsers extends javax.swing.JFrame {
             return;
         }
         try {
-            String sql = "INSERT INTO users (role,first_name,last_name,username, password, email, contact_number, status) VALUES ( ?, ? , ? , ? , ?, ?, ? , ? )";
+            String sql = "INSERT INTO users (role,first_name,last_name,username, password, email, contact_number, status) VALUES ( ?, ? , ? , ? , PASSWORD(?), ?, ? , ? )";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
             pst.setString(1, role);

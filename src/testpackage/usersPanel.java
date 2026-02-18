@@ -115,6 +115,8 @@ public class usersPanel extends javax.swing.JFrame {
 
     private void RegisterButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_RegisterButton1ActionPerformed
         // TODO add your handling code here:
+        addUsers addUser = new addUsers();
+        addUser.show();
     }//GEN-LAST:event_RegisterButton1ActionPerformed
 
     /**
