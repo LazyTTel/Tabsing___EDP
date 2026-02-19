@@ -58,8 +58,6 @@ public class addUsers extends javax.swing.JFrame {
         Fullname_label1 = new javax.swing.JLabel();
         Status = new javax.swing.JComboBox<>();
         Status_label = new javax.swing.JLabel();
-        UserId = new javax.swing.JTextField();
-        Email_label1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setBackground(new java.awt.Color(0, 0, 0));
@@ -91,40 +89,40 @@ public class addUsers extends javax.swing.JFrame {
         Name_Label.setForeground(new java.awt.Color(88, 51, 0));
         Name_Label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Name_Label.setText("Username");
-        jPanel1.add(Name_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 260, 90, -1));
+        jPanel1.add(Name_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 200, 90, -1));
 
         Name.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 NameActionPerformed(evt);
             }
         });
-        jPanel1.add(Name, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 280, 240, 30));
+        jPanel1.add(Name, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 220, 240, 30));
 
         Password_Label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         Password_Label.setForeground(new java.awt.Color(88, 51, 0));
         Password_Label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Password_Label.setText("Password");
-        jPanel1.add(Password_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 320, 90, -1));
+        jPanel1.add(Password_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 260, 90, -1));
 
         Password.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 PasswordActionPerformed(evt);
             }
         });
-        jPanel1.add(Password, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 340, 240, 30));
+        jPanel1.add(Password, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 280, 240, 30));
 
         Password_Label1.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         Password_Label1.setForeground(new java.awt.Color(88, 51, 0));
         Password_Label1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Password_Label1.setText("Confirm Password");
-        jPanel1.add(Password_Label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 380, 120, -1));
+        jPanel1.add(Password_Label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 320, 120, -1));
 
         confirmPassword.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 confirmPasswordActionPerformed(evt);
             }
         });
-        jPanel1.add(confirmPassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 400, 240, 30));
+        jPanel1.add(confirmPassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 340, 240, 30));
 
         RegisterButton.setBackground(new java.awt.Color(88, 51, 0));
         RegisterButton.setFont(new java.awt.Font("Tw Cen MT", 1, 14)); // NOI18N
@@ -143,7 +141,7 @@ public class addUsers extends javax.swing.JFrame {
                 FirstnameActionPerformed(evt);
             }
         });
-        jPanel1.add(Firstname, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 160, 240, 30));
+        jPanel1.add(Firstname, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 100, 240, 30));
 
         Role_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         Role_label.setForeground(new java.awt.Color(88, 51, 0));
@@ -158,7 +156,7 @@ public class addUsers extends javax.swing.JFrame {
         Fullname_label.setForeground(new java.awt.Color(88, 51, 0));
         Fullname_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Fullname_label.setText("First Name");
-        jPanel1.add(Fullname_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 140, 90, -1));
+        jPanel1.add(Fullname_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 80, 90, -1));
 
         ContactNumber_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         ContactNumber_label.setForeground(new java.awt.Color(88, 51, 0));
@@ -178,26 +176,26 @@ public class addUsers extends javax.swing.JFrame {
                 EmailActionPerformed(evt);
             }
         });
-        jPanel1.add(Email, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 100, 240, 30));
+        jPanel1.add(Email, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 40, 240, 30));
 
         Email_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         Email_label.setForeground(new java.awt.Color(88, 51, 0));
         Email_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Email_label.setText("Email");
-        jPanel1.add(Email_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 80, 90, -1));
+        jPanel1.add(Email_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 90, -1));
 
         Lastname.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 LastnameActionPerformed(evt);
             }
         });
-        jPanel1.add(Lastname, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 220, 240, 30));
+        jPanel1.add(Lastname, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 160, 240, 30));
 
         Fullname_label1.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
         Fullname_label1.setForeground(new java.awt.Color(88, 51, 0));
         Fullname_label1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         Fullname_label1.setText("Last Name");
-        jPanel1.add(Fullname_label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 200, 90, -1));
+        jPanel1.add(Fullname_label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 140, 90, -1));
 
         Status.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Active", "Inactive" }));
         jPanel1.add(Status, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 160, 190, 30));
@@ -208,19 +206,6 @@ public class addUsers extends javax.swing.JFrame {
         Status_label.setText("Status");
         jPanel1.add(Status_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 140, 90, -1));
 
-        UserId.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                UserIdActionPerformed(evt);
-            }
-        });
-        jPanel1.add(UserId, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 40, 240, 30));
-
-        Email_label1.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
-        Email_label1.setForeground(new java.awt.Color(88, 51, 0));
-        Email_label1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        Email_label1.setText("User ID");
-        jPanel1.add(Email_label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 20, 90, -1));
-
         getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 0, 500, 500));
 
         pack();
@@ -229,7 +214,6 @@ public class addUsers extends javax.swing.JFrame {
 
     private void RegisterButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_RegisterButtonActionPerformed
         
-        int userID = parseInt(UserId.getText());
         String role = Role.getItemAt(Role.getSelectedIndex());
         String firstname = Firstname.getText();
         String lastname = Lastname.getText();
@@ -254,7 +238,7 @@ public class addUsers extends javax.swing.JFrame {
             return;
         }
         try {
-            String sql = "INSERT INTO users (role,first_name,last_name,username, password, email, contact_number, status, user_id) VALUES ( ?, ? , ? , ? , PASSWORD(?), ?, ? , ?, ?)";
+            String sql = "INSERT INTO users (role,first_name,last_name,username, password, email, contact_number, status) VALUES ( ?, ? , ? , ? , PASSWORD(?), ?, ? , ? )";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
             pst.setString(1, role);
@@ -265,7 +249,6 @@ public class addUsers extends javax.swing.JFrame {
             pst.setString(6, email);
             pst.setString(7, contactNumber);
             pst.setString(8, status);   
-            pst.setInt(9, userID);
             
             int rowsAffected = pst.executeUpdate();
             if (rowsAffected > 0) {
@@ -309,10 +292,6 @@ public class addUsers extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_LastnameActionPerformed
 
-    private void UserIdActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_UserIdActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_UserIdActionPerformed
-
     /**
      * @param args the command line arguments
      */
@@ -354,7 +333,6 @@ public class addUsers extends javax.swing.JFrame {
     private javax.swing.JLabel ContactNumber_label;
     private javax.swing.JTextField Email;
     private javax.swing.JLabel Email_label;
-    private javax.swing.JLabel Email_label1;
     private javax.swing.JTextField Firstname;
     private javax.swing.JLabel Fullname_label;
     private javax.swing.JLabel Fullname_label1;
@@ -371,7 +349,6 @@ public class addUsers extends javax.swing.JFrame {
     private javax.swing.JLabel Role_label;
     private javax.swing.JComboBox<String> Status;
     private javax.swing.JLabel Status_label;
-    private javax.swing.JTextField UserId;
     private javax.swing.JTextField confirmPassword;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;

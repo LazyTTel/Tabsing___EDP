@@ -63,21 +63,15 @@ public class addProduct extends javax.swing.JFrame {
         reorderLevelLbl = new javax.swing.JLabel();
         stockStatusCmb = new javax.swing.JComboBox<>();
         stockStatusLbl = new javax.swing.JLabel();
-        productIDTxtField = new javax.swing.JTextField();
-        barcodeLbl1 = new javax.swing.JLabel();
         viewStocksBtn = new javax.swing.JButton();
         clearBtn1 = new javax.swing.JButton();
         saveBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(750, 403));
-        setMinimumSize(new java.awt.Dimension(750, 403));
+        setMinimumSize(new java.awt.Dimension(750, 700));
         setResizable(false);
 
         jPanel2.setBackground(new java.awt.Color(75, 51, 0));
-        jPanel2.setMaximumSize(new java.awt.Dimension(750, 403));
-        jPanel2.setMinimumSize(new java.awt.Dimension(750, 403));
-        jPanel2.setPreferredSize(new java.awt.Dimension(750, 403));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel11.setFont(new java.awt.Font("Segoe UI Black", 0, 35)); // NOI18N
@@ -98,9 +92,6 @@ public class addProduct extends javax.swing.JFrame {
         jPanel2.add(exitBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 10, -1, 40));
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 188));
-        jPanel1.setMaximumSize(new java.awt.Dimension(750, 403));
-        jPanel1.setMinimumSize(new java.awt.Dimension(750, 403));
-        jPanel1.setPreferredSize(new java.awt.Dimension(750, 403));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         productIdentificationPnl.setBackground(new java.awt.Color(255, 255, 188));
@@ -118,21 +109,21 @@ public class addProduct extends javax.swing.JFrame {
                 productnameTxtFieldActionPerformed(evt);
             }
         });
-        productIdentificationPnl.add(productnameTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 130, 220, -1));
+        productIdentificationPnl.add(productnameTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 90, 220, -1));
 
         barcodeTxtField.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 barcodeTxtFieldActionPerformed(evt);
             }
         });
-        productIdentificationPnl.add(barcodeTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 90, 240, -1));
+        productIdentificationPnl.add(barcodeTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 50, 240, -1));
 
         categoryCmb.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         productIdentificationPnl.add(categoryCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 50, 220, -1));
 
         productNameLbl1.setForeground(new java.awt.Color(75, 51, 0));
         productNameLbl1.setText("Product Name");
-        productIdentificationPnl.add(productNameLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 120, 90, 40));
+        productIdentificationPnl.add(productNameLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 80, 90, 40));
 
         categoryLbl1.setForeground(new java.awt.Color(75, 51, 0));
         categoryLbl1.setText("Category");
@@ -140,17 +131,17 @@ public class addProduct extends javax.swing.JFrame {
 
         supplierLbl1.setForeground(new java.awt.Color(75, 51, 0));
         supplierLbl1.setText("Description");
-        productIdentificationPnl.add(supplierLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 190, -1, 20));
+        productIdentificationPnl.add(supplierLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, -1, 20));
 
         barcodeLbl.setForeground(new java.awt.Color(75, 51, 0));
         barcodeLbl.setText("Barcode");
-        productIdentificationPnl.add(barcodeLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 90, 60, 20));
+        productIdentificationPnl.add(barcodeLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 50, 60, 20));
 
         descriptionTxtArea.setColumns(20);
         descriptionTxtArea.setRows(5);
         jScrollPane2.setViewportView(descriptionTxtArea);
 
-        productIdentificationPnl.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 170, 240, 60));
+        productIdentificationPnl.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 130, 240, 60));
 
         unitPriceTxtField.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -203,22 +194,11 @@ public class addProduct extends javax.swing.JFrame {
 
         stockStatusCmb.setForeground(new java.awt.Color(75, 51, 0));
         stockStatusCmb.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Available", "Hold", "Expired" }));
-        productIdentificationPnl.add(stockStatusCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 250, 220, -1));
+        productIdentificationPnl.add(stockStatusCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 210, 220, -1));
 
         stockStatusLbl.setForeground(new java.awt.Color(75, 51, 0));
         stockStatusLbl.setText("Stock Status");
-        productIdentificationPnl.add(stockStatusLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 250, -1, 20));
-
-        productIDTxtField.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                productIDTxtFieldActionPerformed(evt);
-            }
-        });
-        productIdentificationPnl.add(productIDTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 50, 240, -1));
-
-        barcodeLbl1.setForeground(new java.awt.Color(75, 51, 0));
-        barcodeLbl1.setText("Product ID");
-        productIdentificationPnl.add(barcodeLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 50, 60, 20));
+        productIdentificationPnl.add(stockStatusLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 210, -1, 20));
 
         jPanel1.add(productIdentificationPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 730, 290));
 
@@ -307,7 +287,6 @@ public class addProduct extends javax.swing.JFrame {
         // TODO add your handling code here:
         ProductStockingSummary productSummary = new ProductStockingSummary();
         //Product Variables
-            int prodId = parseInt(productIDTxtField.getText());
             String barcode = barcodeTxtField.getText();
             String productName = productnameTxtField.getText();
             String description = descriptionTxtArea.getText();   
@@ -324,7 +303,7 @@ public class addProduct extends javax.swing.JFrame {
         //Inserting product data
             try {
             String sql = 
-                    "INSERT INTO products (product_name,description,category_id,barcode, unit_price, cost_price,stock_quantity,reorder_level, unit_of_measure, status, product_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+                    "INSERT INTO products (product_name,description,category_id,barcode, unit_price, cost_price,stock_quantity,reorder_level, unit_of_measure, status) VALUES (?, ?, ?,?, ?, ?, ?, ?, ?, ?)";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
             pst.setString(1, productName);
@@ -337,7 +316,6 @@ public class addProduct extends javax.swing.JFrame {
             pst.setInt(8, reorderLevel);   
             pst.setString(9, unitOfMeasure);  
             pst.setString(10, stockStatus);  
-            pst.setInt(11, prodId); 
             
             int rowsAffected = pst.executeUpdate();
             if (rowsAffected > 0) {
@@ -366,10 +344,6 @@ public class addProduct extends javax.swing.JFrame {
     private void reorderLevelTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_reorderLevelTxtFieldActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_reorderLevelTxtFieldActionPerformed
-
-    private void productIDTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_productIDTxtFieldActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_productIDTxtFieldActionPerformed
 
     /**
      * @param args the command line arguments
@@ -402,14 +376,13 @@ public class addProduct extends javax.swing.JFrame {
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                new addProduct().setVisible(true);
+                new addSupplier().setVisible(true);
             }
         });
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel barcodeLbl;
-    private javax.swing.JLabel barcodeLbl1;
     private javax.swing.JTextField barcodeTxtField;
     private javax.swing.JComboBox<String> categoryCmb;
     private javax.swing.JLabel categoryLbl1;
@@ -422,7 +395,6 @@ public class addProduct extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JTextField productIDTxtField;
     private javax.swing.JPanel productIdentificationPnl;
     private javax.swing.JLabel productInfoLbl;
     private javax.swing.JLabel productNameLbl1;

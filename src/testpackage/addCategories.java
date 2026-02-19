@@ -4,27 +4,26 @@
  */
 package testpackage;
 
-import static java.lang.Float.parseFloat;
 import static java.lang.Integer.parseInt;
-import java.math.BigDecimal;
+import javax.swing.JOptionPane;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import javax.swing.JOptionPane;
-
 /**
  *
  * @author Tabsing-Jo
  */
 public class addCategories extends javax.swing.JFrame {
-    
-    
+
+    Student st = new Student();
+    User user = new User();
 
     /**
-     * Creates new form addSupplier
+     * Creates new form TS
      */
     public addCategories() {
         initComponents();
-        
     }
 
     /**
@@ -37,164 +36,219 @@ public class addCategories extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel2 = new javax.swing.JPanel();
-        jLabel11 = new javax.swing.JLabel();
-        exitBtn = new javax.swing.JButton();
+        Login = new javax.swing.JLabel();
+        Login_Icon = new javax.swing.JLabel();
         jPanel1 = new javax.swing.JPanel();
-        productIdentificationPnl = new javax.swing.JPanel();
-        categoryIdTxtArea = new javax.swing.JTextField();
-        categoryLbl1 = new javax.swing.JLabel();
-        barcodeLbl = new javax.swing.JLabel();
-        categoryNameTxtField = new javax.swing.JTextField();
-        categoryLbl2 = new javax.swing.JLabel();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        descriptionTxtArea = new javax.swing.JTextArea();
-        clearBtn1 = new javax.swing.JButton();
-        saveBtn = new javax.swing.JButton();
+        Name_Label = new javax.swing.JLabel();
+        Name = new javax.swing.JTextField();
+        Password_Label = new javax.swing.JLabel();
+        Password = new javax.swing.JTextField();
+        Password_Label1 = new javax.swing.JLabel();
+        confirmPassword = new javax.swing.JTextField();
+        RegisterButton = new javax.swing.JButton();
+        Firstname = new javax.swing.JTextField();
+        Role_label = new javax.swing.JLabel();
+        Role = new javax.swing.JComboBox<>();
+        Fullname_label = new javax.swing.JLabel();
+        ContactNumber_label = new javax.swing.JLabel();
+        ContactNumber = new javax.swing.JTextField();
+        Email = new javax.swing.JTextField();
+        Email_label = new javax.swing.JLabel();
+        Lastname = new javax.swing.JTextField();
+        Fullname_label1 = new javax.swing.JLabel();
+        Status = new javax.swing.JComboBox<>();
+        Status_label = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(750, 281));
-        setMinimumSize(new java.awt.Dimension(750, 281));
+        setBackground(new java.awt.Color(0, 0, 0));
+        setMinimumSize(new java.awt.Dimension(800, 500));
         setResizable(false);
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel2.setBackground(new java.awt.Color(75, 51, 0));
-        jPanel2.setMaximumSize(new java.awt.Dimension(750, 281));
-        jPanel2.setMinimumSize(new java.awt.Dimension(750, 281));
-        jPanel2.setPreferredSize(new java.awt.Dimension(750, 281));
+        jPanel2.setBackground(new java.awt.Color(88, 51, 0));
+        jPanel2.setMaximumSize(new java.awt.Dimension(800, 500));
+        jPanel2.setMinimumSize(new java.awt.Dimension(800, 500));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel11.setFont(new java.awt.Font("Segoe UI Black", 0, 35)); // NOI18N
-        jLabel11.setForeground(new java.awt.Color(255, 255, 188));
-        jLabel11.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel11.setText("POS - Add Cash Drawer");
-        jPanel2.add(jLabel11, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, -3, -1, 60));
+        Login.setBackground(new java.awt.Color(234, 234, 234));
+        Login.setFont(new java.awt.Font("Tw Cen MT", 1, 50)); // NOI18N
+        Login.setForeground(new java.awt.Color(234, 234, 234));
+        Login.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Login.setText("ADD USERS");
+        jPanel2.add(Login, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 290, 260, 68));
 
-        exitBtn.setBackground(new java.awt.Color(255, 255, 188));
-        exitBtn.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        exitBtn.setForeground(new java.awt.Color(75, 51, 0));
-        exitBtn.setText("Exit");
-        exitBtn.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                exitBtnActionPerformed(evt);
-            }
-        });
-        jPanel2.add(exitBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 10, -1, 40));
+        Login_Icon.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons/person.png"))); // NOI18N
+        jPanel2.add(Login_Icon, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 110, 150, 190));
+
+        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 300, 500));
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 188));
-        jPanel1.setMaximumSize(new java.awt.Dimension(750, 281));
-        jPanel1.setMinimumSize(new java.awt.Dimension(750, 281));
-        jPanel1.setPreferredSize(new java.awt.Dimension(750, 281));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        productIdentificationPnl.setBackground(new java.awt.Color(255, 255, 188));
-        productIdentificationPnl.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(75, 51, 0)));
-        productIdentificationPnl.setForeground(new java.awt.Color(75, 51, 0));
-        productIdentificationPnl.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        Name_Label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Name_Label.setForeground(new java.awt.Color(88, 51, 0));
+        Name_Label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Name_Label.setText("Username");
+        jPanel1.add(Name_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 200, 90, -1));
 
-        categoryIdTxtArea.addActionListener(new java.awt.event.ActionListener() {
+        Name.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                categoryIdTxtAreaActionPerformed(evt);
+                NameActionPerformed(evt);
             }
         });
-        productIdentificationPnl.add(categoryIdTxtArea, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 240, -1));
+        jPanel1.add(Name, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 220, 240, 30));
 
-        categoryLbl1.setForeground(new java.awt.Color(75, 51, 0));
-        categoryLbl1.setText("Description");
-        productIdentificationPnl.add(categoryLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 60, -1, 20));
+        Password_Label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Password_Label.setForeground(new java.awt.Color(88, 51, 0));
+        Password_Label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Password_Label.setText("Password");
+        jPanel1.add(Password_Label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 260, 90, -1));
 
-        barcodeLbl.setForeground(new java.awt.Color(75, 51, 0));
-        barcodeLbl.setText("Category ID");
-        productIdentificationPnl.add(barcodeLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 20, 70, 20));
-
-        categoryNameTxtField.addActionListener(new java.awt.event.ActionListener() {
+        Password.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                categoryNameTxtFieldActionPerformed(evt);
+                PasswordActionPerformed(evt);
             }
         });
-        productIdentificationPnl.add(categoryNameTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 20, 200, 20));
+        jPanel1.add(Password, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 280, 240, 30));
 
-        categoryLbl2.setForeground(new java.awt.Color(75, 51, 0));
-        categoryLbl2.setText("Category Name");
-        productIdentificationPnl.add(categoryLbl2, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 20, -1, 20));
+        Password_Label1.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Password_Label1.setForeground(new java.awt.Color(88, 51, 0));
+        Password_Label1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Password_Label1.setText("Confirm Password");
+        jPanel1.add(Password_Label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 320, 120, -1));
 
-        descriptionTxtArea.setColumns(20);
-        descriptionTxtArea.setRows(5);
-        jScrollPane1.setViewportView(descriptionTxtArea);
-
-        productIdentificationPnl.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 60, 600, -1));
-
-        jPanel1.add(productIdentificationPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 720, 170));
-
-        clearBtn1.setText("Clear");
-        clearBtn1.addActionListener(new java.awt.event.ActionListener() {
+        confirmPassword.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                clearBtn1ActionPerformed(evt);
+                confirmPasswordActionPerformed(evt);
             }
         });
-        jPanel1.add(clearBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 190, -1, -1));
+        jPanel1.add(confirmPassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 340, 240, 30));
 
-        saveBtn.setText("Save");
-        saveBtn.addActionListener(new java.awt.event.ActionListener() {
+        RegisterButton.setBackground(new java.awt.Color(88, 51, 0));
+        RegisterButton.setFont(new java.awt.Font("Tw Cen MT", 1, 14)); // NOI18N
+        RegisterButton.setForeground(new java.awt.Color(255, 255, 188));
+        RegisterButton.setText("ADD");
+        RegisterButton.setBorder(null);
+        RegisterButton.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                saveBtnActionPerformed(evt);
+                RegisterButtonActionPerformed(evt);
             }
         });
-        jPanel1.add(saveBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 190, -1, -1));
+        jPanel1.add(RegisterButton, new org.netbeans.lib.awtextra.AbsoluteConstraints(400, 450, 80, 30));
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, Short.MAX_VALUE)
-                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 222, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0))
-        );
+        Firstname.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                FirstnameActionPerformed(evt);
+            }
+        });
+        jPanel1.add(Firstname, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 100, 240, 30));
+
+        Role_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Role_label.setForeground(new java.awt.Color(88, 51, 0));
+        Role_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Role_label.setText("Role");
+        jPanel1.add(Role_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 20, 90, -1));
+
+        Role.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Admin", "Cashier", "Manager" }));
+        jPanel1.add(Role, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 40, 190, 30));
+
+        Fullname_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Fullname_label.setForeground(new java.awt.Color(88, 51, 0));
+        Fullname_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Fullname_label.setText("First Name");
+        jPanel1.add(Fullname_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 80, 90, -1));
+
+        ContactNumber_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        ContactNumber_label.setForeground(new java.awt.Color(88, 51, 0));
+        ContactNumber_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        ContactNumber_label.setText("Contact No.");
+        jPanel1.add(ContactNumber_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 80, 90, -1));
+
+        ContactNumber.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                ContactNumberActionPerformed(evt);
+            }
+        });
+        jPanel1.add(ContactNumber, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 100, 190, 30));
+
+        Email.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                EmailActionPerformed(evt);
+            }
+        });
+        jPanel1.add(Email, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 40, 240, 30));
+
+        Email_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Email_label.setForeground(new java.awt.Color(88, 51, 0));
+        Email_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Email_label.setText("Email");
+        jPanel1.add(Email_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 90, -1));
+
+        Lastname.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                LastnameActionPerformed(evt);
+            }
+        });
+        jPanel1.add(Lastname, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 160, 240, 30));
+
+        Fullname_label1.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Fullname_label1.setForeground(new java.awt.Color(88, 51, 0));
+        Fullname_label1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Fullname_label1.setText("Last Name");
+        jPanel1.add(Fullname_label1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 140, 90, -1));
+
+        Status.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Active", "Inactive" }));
+        jPanel1.add(Status, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 160, 190, 30));
+
+        Status_label.setFont(new java.awt.Font("Tw Cen MT", 0, 14)); // NOI18N
+        Status_label.setForeground(new java.awt.Color(88, 51, 0));
+        Status_label.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        Status_label.setText("Status");
+        jPanel1.add(Status_label, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 140, 90, -1));
+
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 0, 500, 500));
 
         pack();
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
-    private void categoryNameTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_categoryNameTxtFieldActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_categoryNameTxtFieldActionPerformed
-
-    private void categoryIdTxtAreaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_categoryIdTxtAreaActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_categoryIdTxtAreaActionPerformed
-
-    
-    
-    private void clearBtn1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_clearBtn1ActionPerformed
-        // TODO add your handling code here:
-        categoryIdTxtArea.setText("");  
-        categoryNameTxtField.setText("");
-        descriptionTxtArea.setText("");
-    }//GEN-LAST:event_clearBtn1ActionPerformed
-
-    private void saveBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_saveBtnActionPerformed
-        // TODO add your handling code here:
-        ProductStockingSummary productSummary = new ProductStockingSummary();
-        //Product Variables
-            int categoryID = parseInt(categoryIdTxtArea.getText());
-            String categoryName = categoryNameTxtField.getText();
-            String description = descriptionTxtArea.getText();  
-            
-            
-        //Inserting product data
-            try {
-            String sql = 
-                    "INSERT INTO categories (category_id,category_name,description) VALUES (?, ?, ?)";
+    private void RegisterButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_RegisterButtonActionPerformed
+        
+        String role = Role.getItemAt(Role.getSelectedIndex());
+        String firstname = Firstname.getText();
+        String lastname = Lastname.getText();
+        String username = Name.getText();
+        String password = Password.getText();
+        String passwordConfirm = confirmPassword.getText();
+        String email = Email.getText();
+        String contactNumber = ContactNumber.getText();
+        String status = Status.getItemAt(Status.getSelectedIndex());
+        java.sql.Timestamp date = new java.sql.Timestamp(new java.util.Date().getTime());
+        
+        
+        if (username.isEmpty() || password.isEmpty() || passwordConfirm.isEmpty() 
+                || role.isEmpty() || firstname.isEmpty() || lastname.isEmpty() 
+                || firstname.isEmpty() || username.isEmpty() || contactNumber.isEmpty()
+                 || status.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Please fill in all fields!");
+            return;
+        }
+        if(!passwordConfirm.equals(password)){ 
+            JOptionPane.showMessageDialog(this, "Passwords must match!");
+            return;
+        }
+        try {
+            String sql = "INSERT INTO users (role,first_name,last_name,username, password, email, contact_number, status) VALUES ( ?, ? , ? , ? , ?, ?, ? , ? )";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
-            pst.setInt(1, categoryID);
-            pst.setString(2, categoryName);
-            pst.setString(3, description);
+            pst.setString(1, role);
+            pst.setString(2, firstname);
+            pst.setString(3, lastname);
+            pst.setString(4, username);
+            pst.setString(5, password);
+            pst.setString(6, email);
+            pst.setString(7, contactNumber);
+            pst.setString(8, status);   
             
             int rowsAffected = pst.executeUpdate();
             if (rowsAffected > 0) {
@@ -203,18 +257,40 @@ public class addCategories extends javax.swing.JFrame {
                 JOptionPane.showMessageDialog(this, "Invalid Username or Password");
             }
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(this, "Error uploading Audit Log data");
+            JOptionPane.showMessageDialog(this, "Database Connection Error");
             e.printStackTrace();
         }
-    }//GEN-LAST:event_saveBtnActionPerformed
+    }//GEN-LAST:event_RegisterButtonActionPerformed
 
-    private void exitBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_exitBtnActionPerformed
+    private void NameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_NameActionPerformed
         // TODO add your handling code here:
-        int confirm = JOptionPane.showConfirmDialog(null, "Exit?", "Exit",JOptionPane.YES_NO_OPTION, JOptionPane.WARNING_MESSAGE);
-        if(confirm == JOptionPane.YES_OPTION){
-            this.dispose();
-        }
-    }//GEN-LAST:event_exitBtnActionPerformed
+
+    }//GEN-LAST:event_NameActionPerformed
+
+    private void PasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_PasswordActionPerformed
+        // TODO add your handling code here:
+
+    }//GEN-LAST:event_PasswordActionPerformed
+
+    private void confirmPasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_confirmPasswordActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_confirmPasswordActionPerformed
+
+    private void FirstnameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_FirstnameActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_FirstnameActionPerformed
+
+    private void ContactNumberActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ContactNumberActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_ContactNumberActionPerformed
+
+    private void EmailActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_EmailActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_EmailActionPerformed
+
+    private void LastnameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_LastnameActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_LastnameActionPerformed
 
     /**
      * @param args the command line arguments
@@ -233,13 +309,13 @@ public class addCategories extends javax.swing.JFrame {
                 }
             }
         } catch (ClassNotFoundException ex) {
-            java.util.logging.Logger.getLogger(addSupplier.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (InstantiationException ex) {
-            java.util.logging.Logger.getLogger(addSupplier.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (IllegalAccessException ex) {
-            java.util.logging.Logger.getLogger(addSupplier.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         } catch (javax.swing.UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(addSupplier.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         }
         //</editor-fold>
         //</editor-fold>
@@ -253,19 +329,28 @@ public class addCategories extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel barcodeLbl;
-    private javax.swing.JTextField categoryIdTxtArea;
-    private javax.swing.JLabel categoryLbl1;
-    private javax.swing.JLabel categoryLbl2;
-    private javax.swing.JTextField categoryNameTxtField;
-    private javax.swing.JButton clearBtn1;
-    private javax.swing.JTextArea descriptionTxtArea;
-    private javax.swing.JButton exitBtn;
-    private javax.swing.JLabel jLabel11;
+    private javax.swing.JTextField ContactNumber;
+    private javax.swing.JLabel ContactNumber_label;
+    private javax.swing.JTextField Email;
+    private javax.swing.JLabel Email_label;
+    private javax.swing.JTextField Firstname;
+    private javax.swing.JLabel Fullname_label;
+    private javax.swing.JLabel Fullname_label1;
+    private javax.swing.JTextField Lastname;
+    private javax.swing.JLabel Login;
+    private javax.swing.JLabel Login_Icon;
+    private javax.swing.JTextField Name;
+    private javax.swing.JLabel Name_Label;
+    private javax.swing.JTextField Password;
+    private javax.swing.JLabel Password_Label;
+    private javax.swing.JLabel Password_Label1;
+    private javax.swing.JButton RegisterButton;
+    private javax.swing.JComboBox<String> Role;
+    private javax.swing.JLabel Role_label;
+    private javax.swing.JComboBox<String> Status;
+    private javax.swing.JLabel Status_label;
+    private javax.swing.JTextField confirmPassword;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
-    private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JPanel productIdentificationPnl;
-    private javax.swing.JButton saveBtn;
     // End of variables declaration//GEN-END:variables
 }

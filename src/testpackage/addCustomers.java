@@ -185,10 +185,7 @@ public class addCustomers extends javax.swing.JFrame {
         // TODO add your handling code here:
         customerIDTxtArea.setText("");
         fullnameTxtArea.setText("");
-        contactNumberTxtArea.setText("");   
         addressTxtArea.setText("");
-        emailTxtArea.setText("");
-        loyaltyPointsTxtArea.setText(""); 
         customertypeCmb.setSelectedIndex(0);
     }//GEN-LAST:event_clearBtn1ActionPerformed
 

@@ -8,7 +8,7 @@ public class DBConnection {
         String host = "localhost";
         String username = "root";
         String password = "";
-        String databaseName = "pos_tabsing";
+        String databaseName = "tabsing_pos_db";
         Connection con = null; 
         try { 
             con = DriverManager.getConnection( "jdbc:mysql://"+host+"/"+ databaseName, username, password ); 

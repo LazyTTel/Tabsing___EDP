@@ -54,19 +54,16 @@ public class addSupplier extends javax.swing.JFrame {
         emailLbl = new javax.swing.JLabel();
         supplierStatusCmb = new javax.swing.JComboBox<>();
         supplierStatusLbl = new javax.swing.JLabel();
-        supplierIDTxtField = new javax.swing.JTextField();
-        supplierNameLbl1 = new javax.swing.JLabel();
         viewStocksBtn = new javax.swing.JButton();
         clearBtn1 = new javax.swing.JButton();
         saveBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(750, 334));
-        setMinimumSize(new java.awt.Dimension(750, 334));
+        setMaximumSize(new java.awt.Dimension(750, 700));
+        setMinimumSize(new java.awt.Dimension(750, 700));
         setResizable(false);
 
         jPanel2.setBackground(new java.awt.Color(75, 51, 0));
-        jPanel2.setPreferredSize(new java.awt.Dimension(750, 334));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel11.setFont(new java.awt.Font("Segoe UI Black", 0, 35)); // NOI18N
@@ -87,9 +84,6 @@ public class addSupplier extends javax.swing.JFrame {
         jPanel2.add(exitBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 10, -1, 40));
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 188));
-        jPanel1.setMaximumSize(new java.awt.Dimension(750, 334));
-        jPanel1.setMinimumSize(new java.awt.Dimension(750, 334));
-        jPanel1.setPreferredSize(new java.awt.Dimension(750, 334));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         stockBatchPnl.setBackground(new java.awt.Color(255, 255, 188));
@@ -101,21 +95,21 @@ public class addSupplier extends javax.swing.JFrame {
         productInfoLbl1.setForeground(new java.awt.Color(75, 51, 0));
         productInfoLbl1.setText("Supplier Details");
         stockBatchPnl.add(productInfoLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, 260, 30));
-        stockBatchPnl.add(supplierNameTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 90, 220, -1));
+        stockBatchPnl.add(supplierNameTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 50, 220, -1));
 
         supplierNameLbl.setForeground(new java.awt.Color(75, 51, 0));
         supplierNameLbl.setText("Supplier Name");
-        stockBatchPnl.add(supplierNameLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 90, -1, 20));
-        stockBatchPnl.add(contactNumberTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 170, 220, -1));
+        stockBatchPnl.add(supplierNameLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 50, -1, 20));
+        stockBatchPnl.add(contactNumberTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 130, 220, -1));
 
         contactNumberLbl.setForeground(new java.awt.Color(75, 51, 0));
         contactNumberLbl.setText("Contact No.");
-        stockBatchPnl.add(contactNumberLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 170, -1, 20));
+        stockBatchPnl.add(contactNumberLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 130, -1, 20));
 
         contactPersonLbl.setForeground(new java.awt.Color(75, 51, 0));
         contactPersonLbl.setText("Contact Person");
-        stockBatchPnl.add(contactPersonLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 130, -1, 20));
-        stockBatchPnl.add(contactPersonTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 130, 220, -1));
+        stockBatchPnl.add(contactPersonLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 90, -1, 20));
+        stockBatchPnl.add(contactPersonTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 90, 220, -1));
         stockBatchPnl.add(addressTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 90, 220, -1));
 
         addressLbl.setForeground(new java.awt.Color(75, 51, 0));
@@ -134,13 +128,8 @@ public class addSupplier extends javax.swing.JFrame {
         supplierStatusLbl.setForeground(new java.awt.Color(75, 51, 0));
         supplierStatusLbl.setText("Supplier Status");
         stockBatchPnl.add(supplierStatusLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(400, 130, -1, 20));
-        stockBatchPnl.add(supplierIDTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 50, 220, -1));
 
-        supplierNameLbl1.setForeground(new java.awt.Color(75, 51, 0));
-        supplierNameLbl1.setText("Supplier ID");
-        stockBatchPnl.add(supplierNameLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 50, -1, 20));
-
-        jPanel1.add(stockBatchPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 730, 220));
+        jPanel1.add(stockBatchPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 730, 180));
 
         viewStocksBtn.setText("View Stocks");
         viewStocksBtn.addActionListener(new java.awt.event.ActionListener() {
@@ -148,7 +137,7 @@ public class addSupplier extends javax.swing.JFrame {
                 viewStocksBtnActionPerformed(evt);
             }
         });
-        jPanel1.add(viewStocksBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 240, 100, -1));
+        jPanel1.add(viewStocksBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 200, 100, -1));
 
         clearBtn1.setText("Clear");
         clearBtn1.addActionListener(new java.awt.event.ActionListener() {
@@ -156,7 +145,7 @@ public class addSupplier extends javax.swing.JFrame {
                 clearBtn1ActionPerformed(evt);
             }
         });
-        jPanel1.add(clearBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 240, -1, -1));
+        jPanel1.add(clearBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 200, -1, -1));
 
         saveBtn.setText("Save");
         saveBtn.addActionListener(new java.awt.event.ActionListener() {
@@ -164,21 +153,22 @@ public class addSupplier extends javax.swing.JFrame {
                 saveBtnActionPerformed(evt);
             }
         });
-        jPanel1.add(saveBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 240, -1, -1));
+        jPanel1.add(saveBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 200, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, 750, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(0, 0, Short.MAX_VALUE)
-                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 275, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 233, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 0, 0))
         );
 
         pack();
@@ -189,7 +179,6 @@ public class addSupplier extends javax.swing.JFrame {
         // TODO add your handling code here:
 
         //Supplier Variables
-        int  supplierId = parseInt(supplierIDTxtField.getText());
         String supplierName = supplierNameTxtField.getText();
         String contactPerson = contactPersonTxtField.getText();
         String contactNumber = contactNumberTxtField.getText();
@@ -200,7 +189,7 @@ public class addSupplier extends javax.swing.JFrame {
         //Inserting supplier data
         try {
             String sql =
-            "INSERT INTO suppliers (supplier_name, contact_person,contact_number,email,address,status, supplier_id) VALUES (?, ?, ?, ?, ?, ?, ?)";
+            "INSERT INTO suppliers (supplier_name, contact_person,contact_number,email,address,status) VALUES (?, ?, ?, ?, ?, ?)";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
             pst.setString(1, supplierName);
@@ -209,7 +198,6 @@ public class addSupplier extends javax.swing.JFrame {
             pst.setString(4, email);
             pst.setString(5, address);
             pst.setString(6, supplierStatus);
-            pst.setInt(7, supplierId);
 
             int rowsAffected = pst.executeUpdate();
             if (rowsAffected > 0) {
@@ -301,9 +289,7 @@ public class addSupplier extends javax.swing.JFrame {
     private javax.swing.JLabel productInfoLbl1;
     private javax.swing.JButton saveBtn;
     private javax.swing.JPanel stockBatchPnl;
-    private javax.swing.JTextField supplierIDTxtField;
     private javax.swing.JLabel supplierNameLbl;
-    private javax.swing.JLabel supplierNameLbl1;
     private javax.swing.JTextField supplierNameTxtField;
     private javax.swing.JComboBox<String> supplierStatusCmb;
     private javax.swing.JLabel supplierStatusLbl;
