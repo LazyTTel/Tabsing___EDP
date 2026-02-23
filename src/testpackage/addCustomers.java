@@ -47,10 +47,14 @@ public class addCustomers extends javax.swing.JFrame {
         categoryLbl1 = new javax.swing.JLabel();
         barcodeLbl = new javax.swing.JLabel();
         addressTxtArea = new javax.swing.JTextField();
-        categoryLbl3 = new javax.swing.JLabel();
-        customertypeCmb = new javax.swing.JComboBox<>();
-        statusCmb = new javax.swing.JComboBox<>();
+        customerTypeCmb = new javax.swing.JComboBox<>();
         categoryLbl4 = new javax.swing.JLabel();
+        contactNumberTxtField = new javax.swing.JTextField();
+        productNameLbl2 = new javax.swing.JLabel();
+        emailTxtField = new javax.swing.JTextField();
+        productNameLbl3 = new javax.swing.JLabel();
+        loyaltyPointsTxtField = new javax.swing.JTextField();
+        categoryLbl2 = new javax.swing.JLabel();
         clearBtn1 = new javax.swing.JButton();
         saveBtn = new javax.swing.JButton();
 
@@ -69,7 +73,7 @@ public class addCustomers extends javax.swing.JFrame {
         jLabel11.setFont(new java.awt.Font("Segoe UI Black", 0, 35)); // NOI18N
         jLabel11.setForeground(new java.awt.Color(255, 255, 188));
         jLabel11.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel11.setText("POS - Add Cash Drawer");
+        jLabel11.setText("POS - Add Customer");
         jPanel2.add(jLabel11, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, -3, -1, 60));
 
         exitBtn.setBackground(new java.awt.Color(255, 255, 188));
@@ -109,7 +113,7 @@ public class addCustomers extends javax.swing.JFrame {
         productIdentificationPnl.add(customerIDTxtArea, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, 240, -1));
 
         productNameLbl1.setForeground(new java.awt.Color(75, 51, 0));
-        productNameLbl1.setText("Disc. Name");
+        productNameLbl1.setText("Full Name");
         productIdentificationPnl.add(productNameLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 50, 90, 40));
 
         categoryLbl1.setForeground(new java.awt.Color(75, 51, 0));
@@ -117,7 +121,7 @@ public class addCustomers extends javax.swing.JFrame {
         productIdentificationPnl.add(categoryLbl1, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 20, -1, 20));
 
         barcodeLbl.setForeground(new java.awt.Color(75, 51, 0));
-        barcodeLbl.setText("Discount ID");
+        barcodeLbl.setText("Customer ID");
         productIdentificationPnl.add(barcodeLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 20, 70, 20));
 
         addressTxtArea.addActionListener(new java.awt.event.ActionListener() {
@@ -127,19 +131,45 @@ public class addCustomers extends javax.swing.JFrame {
         });
         productIdentificationPnl.add(addressTxtArea, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 20, 200, 20));
 
-        categoryLbl3.setForeground(new java.awt.Color(75, 51, 0));
-        categoryLbl3.setText("Discount Type");
-        productIdentificationPnl.add(categoryLbl3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 100, -1, 20));
-
-        customertypeCmb.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Percentage", "Fixed" }));
-        productIdentificationPnl.add(customertypeCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 100, 210, -1));
-
-        statusCmb.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Active", "Inactive" }));
-        productIdentificationPnl.add(statusCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 60, 200, -1));
+        customerTypeCmb.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Regular", "VIP", " " }));
+        productIdentificationPnl.add(customerTypeCmb, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 100, 200, -1));
 
         categoryLbl4.setForeground(new java.awt.Color(75, 51, 0));
-        categoryLbl4.setText("Status");
-        productIdentificationPnl.add(categoryLbl4, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 60, 60, 20));
+        categoryLbl4.setText("Customer Type");
+        productIdentificationPnl.add(categoryLbl4, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 100, -1, 20));
+
+        contactNumberTxtField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                contactNumberTxtFieldActionPerformed(evt);
+            }
+        });
+        productIdentificationPnl.add(contactNumberTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 100, 240, -1));
+
+        productNameLbl2.setForeground(new java.awt.Color(75, 51, 0));
+        productNameLbl2.setText("Contact No.");
+        productIdentificationPnl.add(productNameLbl2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 90, 90, 40));
+
+        emailTxtField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                emailTxtFieldActionPerformed(evt);
+            }
+        });
+        productIdentificationPnl.add(emailTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 140, 240, -1));
+
+        productNameLbl3.setForeground(new java.awt.Color(75, 51, 0));
+        productNameLbl3.setText("Email");
+        productIdentificationPnl.add(productNameLbl3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 130, 90, 40));
+
+        loyaltyPointsTxtField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                loyaltyPointsTxtFieldActionPerformed(evt);
+            }
+        });
+        productIdentificationPnl.add(loyaltyPointsTxtField, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 60, 200, 20));
+
+        categoryLbl2.setForeground(new java.awt.Color(75, 51, 0));
+        categoryLbl2.setText("Loyalty Points");
+        productIdentificationPnl.add(categoryLbl2, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 60, -1, 20));
 
         jPanel1.add(productIdentificationPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 710, 200));
 
@@ -185,8 +215,11 @@ public class addCustomers extends javax.swing.JFrame {
         // TODO add your handling code here:
         customerIDTxtArea.setText("");
         fullnameTxtArea.setText("");
+        contactNumberTxtField.setText("");
+        emailTxtField.setText("");
         addressTxtArea.setText("");
-        customertypeCmb.setSelectedIndex(0);
+        loyaltyPointsTxtField.setText("");
+        customerTypeCmb.setSelectedIndex(0);
     }//GEN-LAST:event_clearBtn1ActionPerformed
 
     private void saveBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_saveBtnActionPerformed
@@ -195,11 +228,11 @@ public class addCustomers extends javax.swing.JFrame {
         //Product Variables
             int customerId = parseInt(customerIDTxtArea.getText());
             String fullname = fullnameTxtArea.getText();
-            String contactNumber = contactNumberTxtArea.getText();
-            String address = addressTxtArea.getText(); 
-            String email = emailTxtArea.getText();
-            int loyaltyPoints = parseInt(loyaltyPointsTxtArea.getText());
-            String customerType = customertypeCmb.getItemAt(customertypeCmb.getSelectedIndex());
+            String contactNumber = contactNumberTxtField.getText();
+            String email = emailTxtField.getText();
+            String address = addressTxtArea.getText();
+            int loyaltyPoints = parseInt(loyaltyPointsTxtField.getText());
+            String customerType = customerTypeCmb.getItemAt(customerTypeCmb.getSelectedIndex());
             
             
         //Inserting product data
@@ -220,10 +253,10 @@ public class addCustomers extends javax.swing.JFrame {
             if (rowsAffected > 0) {
                 JOptionPane.showMessageDialog(this, "Registration Successful"); // Open next JFrame here 
             } else {
-                JOptionPane.showMessageDialog(this, "Invalid Username or Password");
+                JOptionPane.showMessageDialog(this, "Error uploading to database");
             }
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(this, "Error uploading Audit Log data");
+            JOptionPane.showMessageDialog(this, "Error uploading Customer Data data");
             e.printStackTrace();
         }
     }//GEN-LAST:event_saveBtnActionPerformed
@@ -247,6 +280,18 @@ public class addCustomers extends javax.swing.JFrame {
     private void fullnameTxtAreaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_fullnameTxtAreaActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_fullnameTxtAreaActionPerformed
+
+    private void contactNumberTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_contactNumberTxtFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_contactNumberTxtFieldActionPerformed
+
+    private void emailTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_emailTxtFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_emailTxtFieldActionPerformed
+
+    private void loyaltyPointsTxtFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_loyaltyPointsTxtFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_loyaltyPointsTxtFieldActionPerformed
 
     /**
      * @param args the command line arguments
@@ -288,19 +333,23 @@ public class addCustomers extends javax.swing.JFrame {
     private javax.swing.JTextField addressTxtArea;
     private javax.swing.JLabel barcodeLbl;
     private javax.swing.JLabel categoryLbl1;
-    private javax.swing.JLabel categoryLbl3;
+    private javax.swing.JLabel categoryLbl2;
     private javax.swing.JLabel categoryLbl4;
     private javax.swing.JButton clearBtn1;
+    private javax.swing.JTextField contactNumberTxtField;
     private javax.swing.JTextField customerIDTxtArea;
-    private javax.swing.JComboBox<String> customertypeCmb;
+    private javax.swing.JComboBox<String> customerTypeCmb;
+    private javax.swing.JTextField emailTxtField;
     private javax.swing.JButton exitBtn;
     private javax.swing.JTextField fullnameTxtArea;
     private javax.swing.JLabel jLabel11;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
+    private javax.swing.JTextField loyaltyPointsTxtField;
     private javax.swing.JPanel productIdentificationPnl;
     private javax.swing.JLabel productNameLbl1;
+    private javax.swing.JLabel productNameLbl2;
+    private javax.swing.JLabel productNameLbl3;
     private javax.swing.JButton saveBtn;
-    private javax.swing.JComboBox<String> statusCmb;
     // End of variables declaration//GEN-END:variables
 }

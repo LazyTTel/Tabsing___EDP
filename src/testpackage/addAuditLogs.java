@@ -128,11 +128,13 @@ public class addAuditLogs extends javax.swing.JFrame {
 
         descriptionTxtArea.setColumns(20);
         descriptionTxtArea.setRows(5);
+        descriptionTxtArea.setMaximumSize(new java.awt.Dimension(232, 84));
+        descriptionTxtArea.setMinimumSize(new java.awt.Dimension(232, 84));
         jScrollPane1.setViewportView(descriptionTxtArea);
 
-        productIdentificationPnl.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 60, -1, -1));
+        productIdentificationPnl.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 60, 230, -1));
 
-        jPanel1.add(productIdentificationPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 730, 170));
+        jPanel1.add(productIdentificationPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 720, 170));
 
         clearBtn1.setText("Clear");
         clearBtn1.addActionListener(new java.awt.event.ActionListener() {
@@ -194,7 +196,7 @@ public class addAuditLogs extends javax.swing.JFrame {
 
     private void saveBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_saveBtnActionPerformed
         // TODO add your handling code here:
-        ProductStockingSummary productSummary = new ProductStockingSummary();
+        
         //Product Variables
             int logId = parseInt(logIDTxtArea.getText());
             int userId = parseInt(userIDTxtArea.getText());
@@ -204,7 +206,7 @@ public class addAuditLogs extends javax.swing.JFrame {
         //Inserting product data
             try {
             String sql = 
-                    "INSERT INTO audit_logs (log_id,user_id,action_description) VALUES (?, ?, ?, ?)";
+                    "INSERT INTO audit_logs (log_id,user_id,action, description) VALUES (?, ?, ?, ?)";
             Connection con = DBConnection.getConnection();
             PreparedStatement pst = con.prepareStatement(sql);
             pst.setInt(1, logId);

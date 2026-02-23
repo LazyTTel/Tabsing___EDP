@@ -54,13 +54,12 @@ public class addSupplier extends javax.swing.JFrame {
         emailLbl = new javax.swing.JLabel();
         supplierStatusCmb = new javax.swing.JComboBox<>();
         supplierStatusLbl = new javax.swing.JLabel();
-        viewStocksBtn = new javax.swing.JButton();
         clearBtn1 = new javax.swing.JButton();
         saveBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(750, 700));
-        setMinimumSize(new java.awt.Dimension(750, 700));
+        setMaximumSize(new java.awt.Dimension(750, 292));
+        setMinimumSize(new java.awt.Dimension(750, 292));
         setResizable(false);
 
         jPanel2.setBackground(new java.awt.Color(75, 51, 0));
@@ -131,21 +130,13 @@ public class addSupplier extends javax.swing.JFrame {
 
         jPanel1.add(stockBatchPnl, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 730, 180));
 
-        viewStocksBtn.setText("View Stocks");
-        viewStocksBtn.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                viewStocksBtnActionPerformed(evt);
-            }
-        });
-        jPanel1.add(viewStocksBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 200, 100, -1));
-
         clearBtn1.setText("Clear");
         clearBtn1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 clearBtn1ActionPerformed(evt);
             }
         });
-        jPanel1.add(clearBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 200, -1, -1));
+        jPanel1.add(clearBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 200, -1, -1));
 
         saveBtn.setText("Save");
         saveBtn.addActionListener(new java.awt.event.ActionListener() {
@@ -153,7 +144,7 @@ public class addSupplier extends javax.swing.JFrame {
                 saveBtnActionPerformed(evt);
             }
         });
-        jPanel1.add(saveBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 200, -1, -1));
+        jPanel1.add(saveBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(590, 200, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -220,11 +211,6 @@ public class addSupplier extends javax.swing.JFrame {
         addressTxtField.setText("");
         supplierStatusCmb.getItemAt(0);
     }//GEN-LAST:event_clearBtn1ActionPerformed
-
-    private void viewStocksBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_viewStocksBtnActionPerformed
-        // TODO add your handling code here:
-
-    }//GEN-LAST:event_viewStocksBtnActionPerformed
 
     private void exitBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_exitBtnActionPerformed
         // TODO add your handling code here:
@@ -293,6 +279,5 @@ public class addSupplier extends javax.swing.JFrame {
     private javax.swing.JTextField supplierNameTxtField;
     private javax.swing.JComboBox<String> supplierStatusCmb;
     private javax.swing.JLabel supplierStatusLbl;
-    private javax.swing.JButton viewStocksBtn;
     // End of variables declaration//GEN-END:variables
 }
